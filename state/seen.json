@@ -491,7 +491,10 @@
     "house-20037952",
     "house-20037958",
     "house-20037954",
-    "house-20037956"
+    "house-20037956",
+    "house-20037960",
+    "house-20037961",
+    "house-20035057"
   ],
   "senate": [
     "senate-f8d003c0-ca1e-4c39-9d66-632d220180e1",
@@ -522,6 +525,7 @@
     "senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84",
     "senate-1d75cb4e-2c07-44bc-b985-ef13e1142388",
     "senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
-    "senate-79f071aa-f042-4d52-b525-8ebc5808d09c"
+    "senate-79f071aa-f042-4d52-b525-8ebc5808d09c",
+    "senate-66d86a8b-53af-49e8-b99d-95da7b3bdbe6"
   ]
 }
